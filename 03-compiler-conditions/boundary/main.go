@@ -1,7 +1,7 @@
 package main
 
 // defer 8個ちょうどと9個の境界を確かめる。
-// go build -gcflags="-d=defer" ./boundary/ で
+// 1つ上のフォルダで go build -gcflags="-d=defer" ./... を実行すると、
 //   exactly8 の全8個 → open-coded defer
 //   exactly9 の全9個 → stack-allocated defer（9個目だけでなく全部）
 // になることを確認できる。
